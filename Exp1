@@ -12,3 +12,10 @@ print(f"Median (Middle Score): {median_value}")
 print(f"Mode (Most Frequent Score): {mode_value}")
 print(f"Variance (Score Spread): {variance_value}")
 print(f"Standard Deviation (Score Deviation): {std_dev_value}")
+
+OUTPUT:
+Mean (Average Score): 85.4
+Median (Middle Score): 91.0
+Mode (Most Frequent Score): 95
+Variance (Score Spread): 186.7111111111111
+Standard Deviation (Score Deviation): 13.664227424597087
