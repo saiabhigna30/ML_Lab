@@ -1,0 +1,18 @@
+import math
+
+num = 625
+angle_degrees = 90
+
+print("Square Root:", math.sqrt(num))
+print("Factorial:", math.factorial(5))
+print("Logarithm base 10:", math.log10(1000))
+print("Sine of 45 degrees:", math.sin(math.radians(angle_degrees)))
+print("Value of Pi:", math.pi)
+
+
+OUTPUT:
+Square Root: 25.0
+Factorial: 120
+Logarithm base 10: 3.0
+Sine of 45 degrees: 1.0
+Value of Pi: 3.141592653589793
